@@ -3,71 +3,6 @@
  */
 
 export default {
-  householdConsumption: {
-    title: '中国居民消费与世界对比',
-    intro: '中国在电动汽车等单项市场规模很大。衡量整体消费时，可以同时比较各经济体的支出总额、居民消费占本国经济的比重，以及国内人均消费的变化。',
-    caption: '住户及为住户服务的非营利机构最终消费支出',
-    economy: '经济体',
-    gdpShare: '占 GDP 比重',
-    amount: '现价金额（万亿美元）',
-    economies: { CHN: '中国', WLD: '世界', USA: '美国', DEU: '德国', JPN: '日本', IND: '印度', KOR: '韩国' },
-    tableNote: '2024 年，中国占全球同口径支出约 11.8%，现价美元总额低于美国。在中国经济内部，这项支出占 GDP 的比重从 2010 年的 34.6% 升至 2024 年的 40.0%，同期世界值为 56.6%。现价美元总额受人口、价格和汇率影响。比较生活水平还要看按购买力平价调整的人均实际个人消费，其中计入政府为居民提供的教育、医疗等实物转移。',
-    topics: [
-      {
-        title: '视频说了什么？',
-        paragraphs: [
-          {
-            text: '子宸丨灬于 2026 年 10 月发布的视频，以约 17% 的中国人口占比为基准，列举猪肉、服装、电动车、高铁里程、钢材和快递等指标，片尾据此把中国称为最大的单一消费市场，并以美国医疗和学费举例讨论高支出的含义。如果年份、地区和单位一致，某一商品的全球数量份额除以人口份额，可以算出该商品人均量相对世界平均值的倍数。高铁里程衡量基础设施存量，粗钢和水泥还用于建设与生产，这些指标各自回答不同的问题。',
-            sources: ['video']
-          },
-          {
-            text: '国际能源署估计，2025 年中国电动乘用车销量超过 1,300 万辆，约占全球六成。该口径包括纯电和插电式混合动力乘用车。世界钢铁协会统计的同年成品钢材表观使用量，中国为 7.96 亿吨，全球为 17.18 亿吨，约占 46%。钢材表观使用量和视频里的粗钢数字在产品口径上有差异，电动车销量也与视频中所称新能源汽车的范围有差异。',
-            sources: ['electricCars', 'steel']
-          }
-        ]
-      },
-      {
-        title: '国内消费增长有多快？',
-        paragraphs: [
-          {
-            text: '2026 年前三季度，全国居民人均可支配收入 34,230 元，扣除价格因素同比增长 4.4%。人均消费支出 22,354 元，实际增长 2.7%。收入中位数为 28,388 元，是平均数的 82.9%。同期城镇、农村居民人均消费支出分别实际增长 2.1% 和 3.5%。',
-            sources: ['householdSurvey']
-          },
-          {
-            text: '2026 年 1–10 月，社会消费品零售总额名义增长 1.0%。社零主要统计商品零售和餐饮收入，住户调查还覆盖教育、医疗等服务支出。两种数据的时间范围、价格处理和统计对象各有差异。',
-            sources: ['retail', 'householdSurvey']
-          }
-        ]
-      },
-      {
-        title: '哪些因素影响家庭支出？',
-        paragraphs: [
-          {
-            text: '收入和就业预期影响家庭预算。IMF 和世界银行的研究还指出，房地产调整会通过财富和信心影响消费，医疗、养老等风险以及流动人口获得公共服务的限制也会促使家庭增加预防性储蓄。这些机制可以同时存在，描述性数据无法估计各自的贡献。',
-            sources: ['imf', 'worldBankReport']
-          },
-          {
-            text: '2025 年《提振消费专项行动方案》同时列出增收、提高部分社保待遇和扩大消费品以旧换新等措施。以旧换新直接影响符合条件的商品购买成本，增收和社保措施着眼于家庭未来的预算和风险。仅凭相关品类销量，难以判断消费总额增加了多少。',
-            sources: ['policy']
-          }
-        ]
-      }
-    ],
-    sources: {
-      video: 'B 站视频',
-      gdpShare: '世界银行 · GDP 占比',
-      amount: '世界银行 · 现价美元',
-      methodology: 'OECD · 消费统计口径',
-      electricCars: 'IEA · 电动汽车展望',
-      steel: '世界钢铁协会 · 钢材用量',
-      householdSurvey: '国家统计局 · 居民收支',
-      retail: '国家统计局 · 社会消费品零售',
-      imf: 'IMF · 中国消费研究',
-      worldBankReport: '世界银行 · 中国经济简报',
-      policy: '提振消费专项行动方案'
-    }
-  },
-
   // 站点信息
   site: {
     title: '中国 vs 世界其他国家',
@@ -107,6 +42,12 @@ export default {
     gdpGrowth: 'GDP增长率',
     gdpPerCapita: '人均GDP',
     ppp: '购买力平价GDP',
+    householdConsumption: '住户及非营利机构最终消费支出',
+    electricCarSales: '电动乘用车销量',
+    apparentSteelUse: '成品钢材表观使用量',
+    porkUtilization: '猪肉表观消费量',
+    smartphoneShipments: '智能手机出货量',
+    airPassengers: '民航旅客运输量',
     electricityProduction: '发电量',
     steelProduction: '钢铁产量',
     coalProduction: '煤炭产量',
@@ -168,6 +109,8 @@ export default {
     'GW': '吉瓦',
     'million vehicles': '万辆',
     'million units': '百万台',
+    'million cars': '百万辆',
+    'million passenger trips': '百万人次',
     'million CGT': '万总吨',
     'thousand units': '千台',
     'million tonnes SCE': '百万吨标准煤',

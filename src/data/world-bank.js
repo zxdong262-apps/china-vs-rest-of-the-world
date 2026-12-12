@@ -46,6 +46,28 @@ const worldBankData = {
     year: 2024,
     unit: 'trillion Int$'
   },
+
+  // Households and NPISHs final consumption expenditure, current US dollars.
+  // https://data.worldbank.org/indicator/NE.CON.PRVT.CD?locations=CN-1W
+  householdConsumption: {
+    china: 7.486,
+    restOfWorld: 55.708,
+    world: 63.194,
+    source: 'World Bank',
+    year: 2024,
+    unit: 'trillion USD'
+  },
+
+  // Domestic and international passengers carried by registered air carriers.
+  // https://data.worldbank.org/indicator/IS.AIR.PSGR?locations=CN-1W
+  airPassengers: {
+    china: 619.2,
+    restOfWorld: 3649.8,
+    world: 4269.0,
+    source: 'World Bank / ICAO',
+    year: 2023,
+    unit: 'million passenger trips'
+  },
   
   // GDP growth rate (2024, %)
   gdpGrowth: {
