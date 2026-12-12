@@ -10,6 +10,8 @@ import http from 'node:http';
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import data from '../src/data/index.js';
+import locales from '../src/locales/index.js';
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
@@ -80,8 +82,6 @@ describe('Build Output Tests', () => {
 });
 
 describe('Data Module Tests', () => {
-  const data = (await import('../src/data/index.js')).default;
-  
   test('data module should have worldBank data', () => {
     assert.ok(data.worldBank, 'Should have worldBank data');
     assert.ok(data.worldBank.population, 'Should have population data');
@@ -105,8 +105,6 @@ describe('Data Module Tests', () => {
 });
 
 describe('Locale Tests', () => {
-  const locales = (await import('../src/locales/index.js')).default;
-  
   test('should support en_US locale', () => {
     const locale = locales.getLocale('en_US');
     assert.ok(locale, 'Should get en_US locale');
